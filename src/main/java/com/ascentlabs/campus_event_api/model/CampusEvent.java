@@ -1,10 +1,7 @@
-
 package com.ascentlabs.campus_event_api.model;
-
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
-
 public class CampusEvent {
 
     private Long id;
@@ -18,8 +15,7 @@ public class CampusEvent {
     public CampusEvent() {
     }
 
-    public CampusEvent(Long id, String title, String description,
-                       LocalDate date, String venue, int capacity) {
+    public CampusEvent(Long id, String title, String description, LocalDate date, String venue, int capacity) {
         this.id = id;
         this.title = title;
         this.description = description;

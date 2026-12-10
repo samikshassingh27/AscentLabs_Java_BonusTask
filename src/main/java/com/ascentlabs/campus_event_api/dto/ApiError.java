@@ -1,10 +1,6 @@
-
 package com.ascentlabs.campus_event_api.dto;
-
 import java.time.Instant;
-
 public class ApiError {
-
     private Instant timestamp;
     private int status;
     private String error;

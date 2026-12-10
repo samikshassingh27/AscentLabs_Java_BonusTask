@@ -1,6 +1,4 @@
-
 package com.ascentlabs.campus_event_api.dto;
-
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
